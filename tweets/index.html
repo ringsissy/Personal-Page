@@ -3,15 +3,15 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="リン Rin 在 X 上的原创推文存档 — 贞操锁打卡、公司露出与雌堕日常。">
-  <meta name="keywords" content="RingSissy89044, 推文, 贞操锁, 露出, 男娘, SissyRin">
+  <meta name="description" data-i18n-content="desc.tweets" content="リン Rin 在 X 上的原创推文存档 — 贞操锁打卡、公司露出与雌堕日常。">
+  <meta name="keywords" content="SissyRin89044, 推文, 贞操锁, 露出, 男娘, SissyRin">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://sissyrin.cc/tweets/">
   <meta property="og:title" content="最近推文 | リン Rin の小窝">
-  <meta property="og:description" content="从 X @RingSissy89044 同步的原创推文">
+  <meta property="og:description" content="从 X @SissyRin89044 同步的原创推文">
   <meta property="og:url" content="https://sissyrin.cc/tweets/">
   <meta property="og:image" content="https://sissyrin.cc/public/avatar.jpg">
-  <title>最近推文 | リン Rin の小窝</title>
+  <title data-i18n="title.tweets">最近推文 | リン Rin の小窝</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=ZCOOL+KuaiLe&display=swap" rel="stylesheet">
@@ -24,39 +24,48 @@
 
   <nav class="nav" id="nav">
     <a href="/" class="nav-logo">Rin<span>💕</span></a>
-    <button class="nav-toggle" aria-label="打开菜单" aria-expanded="false">
-      <span></span><span></span><span></span>
-    </button>
-    <ul class="nav-links">
-      <li><a href="/#about">关于我</a></li>
-      <li><a href="/#interests">喜好</a></li>
-      <li><a href="/journal/">日记</a></li>
-      <li><a href="/tweets/">推文</a></li>
-      <li><a href="/#gallery">相册</a></li>
-      <li><a href="/#connect">联系</a></li>
-    </ul>
+    <div class="nav-end">
+      <ul class="nav-links">
+        <li><a href="/#about" data-i18n="nav.about">关于我</a></li>
+        <li><a href="/#interests" data-i18n="nav.interests">喜好</a></li>
+        <li><a href="/journal/" data-i18n="nav.journal">日记</a></li>
+        <li><a href="/tweets/" data-i18n="nav.tweets">推文</a></li>
+        <li><a href="/#gallery" data-i18n="nav.gallery">相册</a></li>
+        <li><a href="/#connect" data-i18n="nav.connect">联系</a></li>
+      </ul>
+      <div class="lang-switch" role="group" data-i18n-aria="lang.label" aria-label="语言">
+        <button type="button" data-set-lang="zh" aria-pressed="true">中</button>
+        <button type="button" data-set-lang="ja" aria-pressed="false">日</button>
+        <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <button class="nav-toggle" data-i18n-aria="nav.menu" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
   </nav>
 
   <main class="journal-list-page tweets-page">
     <div class="container">
-      <nav class="breadcrumb" aria-label="面包屑导航">
-        <a href="/">首页</a>
+      <nav class="breadcrumb" data-i18n-aria="crumb.aria" aria-label="面包屑导航">
+        <a href="/" data-i18n="crumb.home">首页</a>
         <span>/</span>
-        <span>最近推文</span>
+        <span data-i18n="crumb.tweets">最近推文</span>
       </nav>
 
       <header class="journal-list-header">
-        <h1><span class="section-icon">🐦</span> 最近推文</h1>
-        <p>来自 <a href="https://x.com/RingSissy89044" target="_blank" rel="noopener" class="section-link">X @RingSissy89044</a> · 2026.08.12 起每一条（含回复）· 更新于 2026.08.26</p>
+        <h1 data-i18n="tweets.h1" data-i18n-html><span class="section-icon">🐦</span> 最近推文</h1>
+        <p data-i18n="tweets.lead" data-i18n-html>来自 <a href="https://x.com/SissyRin89044" target="_blank" rel="noopener" class="section-link">X @SissyRin89044</a> · 2026.08.12 起的原创打卡 · 互动数据更新于 2026.12.25</p>
       </header>
 
+      <p class="section-desc tweets-note" data-i18n="tweets.note">这页只留原创打卡，短回复已去掉。互动数字同步于 2026.12.25。账号设了敏感内容，8 月 26 日之后的时间线用访客身份列不出来，所以更新的帖还没补上。</p>
+
       <div class="tweets-grid" data-tweets>
-        <p class="section-desc">正在同步推文…</p>
+        <p class="section-desc" data-i18n="tweet.loading">正在同步推文…</p>
       </div>
 
-      <p class="manual-footer-note" style="margin-top: 36px;">
+      <p class="manual-footer-note" style="margin-top: 36px;" data-i18n="tweets.foot" data-i18n-html>
         完整互动请去
-        <a href="https://x.com/RingSissy89044" target="_blank" rel="noopener" class="section-link">X @RingSissy89044</a>
+        <a href="https://x.com/SissyRin89044" target="_blank" rel="noopener" class="section-link">X @SissyRin89044</a>
         ，评论和点赞都会被主人拿来加锁天数哦 ~
       </p>
     </div>
@@ -65,7 +74,7 @@
   <footer class="footer">
     <div class="container">
       <p class="footer-brand">リン Rin 💕</p>
-      <p class="footer-copy">媚黑伪娘の小窝 · <a href="/">返回首页</a></p>
+      <p class="footer-copy" data-i18n="footer.back" data-i18n-html>媚黑伪娘の小窝 · <a href="/">返回首页</a></p>
     </div>
   </footer>
 

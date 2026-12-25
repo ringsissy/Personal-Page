@@ -21,7 +21,7 @@
   --border: rgba(255, 110, 180, 0.2);
   --shadow: 0 8px 32px rgba(255, 110, 180, 0.15);
   --radius: 16px;
-  --font: 'Noto Sans SC', system-ui, sans-serif;
+  --font: 'Noto Sans SC', 'Noto Sans JP', system-ui, sans-serif;
   --font-display: 'ZCOOL KuaiLe', cursive;
 }
 
@@ -107,6 +107,42 @@ body {
 
 .nav-logo span {
   margin-left: 2px;
+}
+
+.nav-end {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.lang-switch {
+  display: flex;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.lang-switch button {
+  appearance: none;
+  background: transparent;
+  color: var(--text-muted);
+  border: 0;
+  font: inherit;
+  font-size: 0.75rem;
+  line-height: 1;
+  padding: 6px 9px;
+  cursor: pointer;
+}
+
+.lang-switch button.is-active {
+  background: var(--pink);
+  color: #1a0a14;
+  font-weight: 700;
+}
+
+html[lang="ja"] body {
+  font-family: 'Noto Sans JP', 'Noto Sans SC', system-ui, sans-serif;
 }
 
 .nav-links {
@@ -370,6 +406,13 @@ body {
   color: var(--text-muted);
   font-size: 0.95rem;
   margin-bottom: 48px;
+}
+
+.tweets-note {
+  max-width: 40rem;
+  margin-left: auto;
+  margin-right: auto;
+  text-wrap: balance;
 }
 
 /* About */
@@ -1370,6 +1413,10 @@ body {
 }
 
 @media (max-width: 768px) {
+  .nav-end {
+    gap: 10px;
+  }
+
   .nav-toggle {
     display: flex;
   }
