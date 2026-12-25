@@ -37,7 +37,10 @@
       "bookmarks": 92,
       "views": 43454,
       "hasVideo": true,
-      "media": ["public/tweets/2026-10-12-1.jpg", "public/tweets/2026-10-12-2.jpg"]
+      "media": [
+        "public/tweets/2026-10-12-1.jpg",
+        "public/tweets/2026-10-12-2.jpg"
+      ]
     },
     {
       "id": "2092477838863831468",
@@ -54,7 +57,9 @@
       "bookmarks": 21,
       "views": 23506,
       "hasVideo": true,
-      "media": ["public/tweets/2026-08-26.jpg"]
+      "media": [
+        "public/tweets/2026-08-26.jpg"
+      ]
     },
     {
       "id": "2092116216097960392",
@@ -71,7 +76,9 @@
       "bookmarks": 6,
       "views": 8844,
       "hasVideo": false,
-      "media": ["public/tweets/2026-08-25.jpg"]
+      "media": [
+        "public/tweets/2026-08-25.jpg"
+      ]
     },
     {
       "id": "2091802237987078186",
@@ -88,7 +95,9 @@
       "bookmarks": 3,
       "views": 8383,
       "hasVideo": false,
-      "media": ["public/tweets/2026-08-24.jpg"]
+      "media": [
+        "public/tweets/2026-08-24.jpg"
+      ]
     },
     {
       "id": "2090427942858006906",
@@ -122,7 +131,10 @@
       "bookmarks": 39,
       "views": 47650,
       "hasVideo": true,
-      "media": ["public/tweets/2026-08-18-1.jpg", "public/tweets/2026-08-18-2.jpg"]
+      "media": [
+        "public/tweets/2026-08-18-1.jpg",
+        "public/tweets/2026-08-18-2.jpg"
+      ]
     },
     {
       "id": "2089297253152461036",
@@ -173,7 +185,9 @@
       "bookmarks": 1,
       "views": 5944,
       "hasVideo": true,
-      "media": ["public/tweets/2026-08-13.jpg"]
+      "media": [
+        "public/tweets/2026-08-13.jpg"
+      ]
     },
     {
       "id": "2087385792360644971",
@@ -190,7 +204,101 @@
       "bookmarks": 51,
       "views": 38675,
       "hasVideo": true,
-      "media": ["public/tweets/2026-08-12.jpg"]
+      "media": [
+        "public/tweets/2026-08-12.jpg"
+      ]
+    }
+  ],
+  "journals": [
+    {
+      "date": "2026-08-26",
+      "href": "/journal/2026-08-26",
+      "title": "戴锁第 13 天，别人吃饭我吃鸡巴",
+      "titleKey": "j.0826.h",
+      "text": "同事去吃饭，主人命令 Rin 在公司厕所吃鸡巴。大腿上贴着强制女体化、雌堕母狗、鸡巴套子。",
+      "textKey": "jix.0826.p",
+      "mood": "心情：🐶 彻底废了",
+      "moodKey": "j.0826.mood"
+    },
+    {
+      "date": "2026-08-12",
+      "href": "/journal/2026-08-12",
+      "title": "流量惩罚：公司厕所露出",
+      "titleKey": "j.0812.h",
+      "text": "穿黑丝吊带去公司厕所露出，还写「反正也没流量」——现在 386 赞，锁加到 362 天。",
+      "textKey": "jix.0812.p",
+      "mood": "心情：⛓️ 求互动却求来了加锁",
+      "moodKey": "j.0812.mood"
+    },
+    {
+      "date": "2026-07-17",
+      "href": "/journal/2026-07-17",
+      "title": "足浴店被技师当面羞辱了",
+      "titleKey": "j.0717.h",
+      "text": "黑丝、贞操带、黑桃纹身被当场拆穿……后背被打得通红，腿软到现在还在抖。",
+      "textKey": "jix.0717.p",
+      "mood": "心情：🔥 腿软到现在还在抖",
+      "moodKey": "j.0717.mood"
+    },
+    {
+      "date": "2026-03-08",
+      "href": "/journal/2026-03-08",
+      "title": "深夜刷推又破防了",
+      "titleKey": "j.0308.h",
+      "text": "本来只想刷几条就睡，结果首页全是黑爹发的对比图……锁了 12 天，憋得想哭又好爽。",
+      "textKey": "jix.0308.p",
+      "mood": "心情：💗 羞耻又兴奋",
+      "moodKey": "j.0308.mood"
+    },
+    {
+      "date": "2026-02-14",
+      "href": "/journal/2026-02-14",
+      "title": "情人节穿了新买的蕾丝内裤",
+      "titleKey": "j.0214.h",
+      "text": "粉色蕾丝 + 白色过膝袜，对着镜子拍了半小时。给伪娘博主留言收到了爱心回复。",
+      "textKey": "jix.0214.p",
+      "mood": "心情：🎀 甜蜜自卑",
+      "moodKey": "j.0214.mood"
+    },
+    {
+      "date": "2026-01-20",
+      "href": "/journal/2026-01-20",
+      "title": "第一次听完一整晚催眠音频",
+      "titleKey": "j.0120.h",
+      "text": "「你是黑爹的小母狗」重复了一整夜，醒来枕头湿了一片，白天脑子还在回响。",
+      "textKey": "jix.0120.p",
+      "mood": "心情：🌀 被洗脑中",
+      "moodKey": "j.0120.mood"
+    },
+    {
+      "date": "2025-12-31",
+      "href": "/journal/2025-12-31",
+      "title": "新年愿望：更乖一点",
+      "titleKey": "j.1231.h",
+      "text": "2025 最后一天戴着锁 edges 了三次都没敢解锁。新年愿望是找到愿意调教我的黑爹。",
+      "textKey": "jix.1231.p",
+      "mood": "心情：✨ 充满希望",
+      "moodKey": "j.1231.mood"
+    },
+    {
+      "date": "2025-11-05",
+      "href": "/journal/2025-11-05",
+      "title": "买了第一顶粉色假发",
+      "titleKey": "j.1105.h",
+      "text": "就是头像上这顶！戴上瞬间感觉不一样了，关注了 200 多个伪娘博主。",
+      "textKey": "jix.1105.p",
+      "mood": "心情：🌸 全新的自己",
+      "moodKey": "j.1105.mood"
+    },
+    {
+      "date": "2024-09-15",
+      "href": "/journal/2024-09-15",
+      "title": "注册 X 的第一天",
+      "titleKey": "j.0915.h",
+      "text": "建号时叫 @RingSissy89044，现在是 @SissyRin89044。第一条推荐就是媚黑内容……从此变成了点赞和回复狂魔。",
+      "textKey": "jix.0915.p",
+      "mood": "心情：🖤 命运的开始",
+      "moodKey": "j.0915.mood"
     }
   ]
 }

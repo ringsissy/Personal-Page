@@ -214,6 +214,29 @@ function tweetText(tweet) {
   return tweet.text;
 }
 
+function localizedField(entry, field, key) {
+  const lang = currentLang();
+  const pack = lang !== 'zh' && window.RIN_I18N && window.RIN_I18N[lang];
+  if (pack && key && pack[key]) return pack[key];
+  return entry[field] || '';
+}
+
+function journalCardHTML(entry) {
+  const title = localizedField(entry, 'title', entry.titleKey);
+  const text = localizedField(entry, 'text', entry.textKey);
+  const mood = localizedField(entry, 'mood', entry.moodKey);
+  const dateLabel = entry.date.replace(/-/g, '.');
+  return `
+    <a href="${entry.href}" class="journal-card journal-card-link">
+      <time datetime="${entry.date}">${dateLabel}</time>
+      <h3>${escapeHtml(title)}</h3>
+      <p>${escapeHtml(text)}</p>
+      <span class="journal-mood">${escapeHtml(mood)}</span>
+      <span class="journal-read-more">${escapeHtml(ui('readmore', '阅读全文 →'))}</span>
+    </a>
+  `;
+}
+
 function tweetCardHTML(tweet) {
   const url = `${X_PROFILE}/status/${tweet.id}`;
   const isReply = tweet.type === 'reply';
@@ -276,15 +299,22 @@ function renderTweetMounts(data) {
 
   mounts.forEach(el => {
     const originalsOnly = el.getAttribute('data-tweets-originals') === 'true';
+    const withJournals = el.getAttribute('data-tweets-journals') !== 'false';
     const limit = Number(el.getAttribute('data-tweets-limit') || 0);
     let tweets = originalsOnly ? all.filter(t => t.type !== 'reply') : all;
-    tweets = limit > 0 ? tweets.slice(0, limit) : tweets;
-    if (!tweets.length) {
+    const journals = withJournals && Array.isArray(data.journals) ? data.journals : [];
+    let items = [
+      ...tweets.map(tweet => ({ kind: 'tweet', sort: tweet.createdAt || `${tweet.date}T00:00:00Z`, tweet })),
+      ...journals.map(entry => ({ kind: 'journal', sort: `${entry.date}T00:00:00Z`, entry }))
+    ];
+    items.sort((a, b) => String(b.sort).localeCompare(String(a.sort)));
+    if (limit > 0) items = items.slice(0, limit);
+    if (!items.length) {
       el.innerHTML = `<p class="section-desc">${escapeHtml(ui('tweet.empty', '暂时没有可展示的原创推文。'))}</p>`;
       return;
     }
-    el.innerHTML = tweets.map(tweetCardHTML).join('');
-    el.querySelectorAll('.tweet-card').forEach((card, i) => {
+    el.innerHTML = items.map(item => item.kind === 'journal' ? journalCardHTML(item.entry) : tweetCardHTML(item.tweet)).join('');
+    el.querySelectorAll('.tweet-card, .journal-card').forEach((card, i) => {
       card.style.opacity = '0';
       card.style.transform = 'translateY(24px)';
       card.style.transition = `opacity 0.6s ease ${i * 0.05}s, transform 0.6s ease ${i * 0.05}s`;
